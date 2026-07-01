@@ -1,0 +1,10 @@
+const Loader = ({ text = 'Cargando...' }) => (
+  <div className="loader-container">
+    <div style={{ textAlign: 'center' }}>
+      <div className="loader" />
+      {text && <p className="text-muted text-sm mt-1">{text}</p>}
+    </div>
+  </div>
+);
+
+export default Loader;
